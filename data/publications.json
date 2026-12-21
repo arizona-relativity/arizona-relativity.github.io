@@ -115,6 +115,31 @@
         "publisher": "APS"
       },
       {
+        "bibcode": "2025PhRvD.112l4071H",
+        "author": [
+          "Hu, Zexin",
+          "Doneva, Daniela D.",
+          "Wang, Ziming",
+          "Paschalidis, Vasileios",
+          "Bozzola, Gabriele",
+          "Yazadjiev, Stoytcho S.",
+          "Shao, Lijing"
+        ],
+        "bibstem": [
+          "PhRvD",
+          "PhRvD.112"
+        ],
+        "doi": [
+          "10.1103/ptbz-g4kx",
+          "10.48550/arXiv.2509.07111"
+        ],
+        "title": [
+          "Ringdown mode amplitudes of charged binary black holes"
+        ],
+        "year": "2025",
+        "publisher": "APS"
+      },
+      {
         "bibcode": "2025ApJ...994L..45F",
         "author": [
           "Franz, Noah",
@@ -188,31 +213,6 @@
         ],
         "year": "2025",
         "publisher": "IOP"
-      },
-      {
-        "bibcode": "2025PhRvD.112l4071H",
-        "author": [
-          "Hu, Zexin",
-          "Doneva, Daniela D.",
-          "Wang, Ziming",
-          "Paschalidis, Vasileios",
-          "Bozzola, Gabriele",
-          "Yazadjiev, Stoytcho S.",
-          "Shao, Lijing"
-        ],
-        "bibstem": [
-          "PhRvD",
-          "PhRvD.112"
-        ],
-        "doi": [
-          "10.1103/ptbz-g4kx",
-          "10.48550/arXiv.2509.07111"
-        ],
-        "title": [
-          "Ringdown mode amplitudes of charged binary black holes"
-        ],
-        "year": "2025",
-        "publisher": "APS"
       },
       {
         "bibcode": "2025ApJ...993..176W",
@@ -441,27 +441,6 @@
         "publisher": "APS"
       },
       {
-        "bibcode": "2025ApJ...984L..47M",
-        "author": [
-          "Manikantan, Vikram",
-          "Paschalidis, Vasileios",
-          "Bozzola, Gabriele"
-        ],
-        "bibstem": [
-          "ApJL",
-          "ApJL..984"
-        ],
-        "doi": [
-          "10.3847/2041-8213/adccb8",
-          "10.48550/arXiv.2411.11955"
-        ],
-        "title": [
-          "Coincident Multimessenger Bursts from Eccentric Supermassive Binary Black Holes"
-        ],
-        "year": "2025",
-        "publisher": "IOP"
-      },
-      {
         "bibcode": "2025PhRvD.111j4031S",
         "author": [
           "Smith, M. A. M.",
@@ -504,25 +483,25 @@
         "publisher": "APS"
       },
       {
-        "bibcode": "2024PhRvD.110d4037N",
+        "bibcode": "2025ApJ...984L..47M",
         "author": [
-          "Naseri, Mahdi",
-          "Bozzola, Gabriele",
-          "Paschalidis, Vasileios"
+          "Manikantan, Vikram",
+          "Paschalidis, Vasileios",
+          "Bozzola, Gabriele"
         ],
         "bibstem": [
-          "PhRvD",
-          "PhRvD.110"
+          "ApJL",
+          "ApJL..984"
         ],
         "doi": [
-          "10.1103/PhysRevD.110.044037",
-          "10.48550/arXiv.2406.15544"
+          "10.3847/2041-8213/adccb8",
+          "10.48550/arXiv.2411.11955"
         ],
         "title": [
-          "Exploring pathways to forming twin stars"
+          "Coincident Multimessenger Bursts from Eccentric Supermassive Binary Black Holes"
         ],
-        "year": "2024",
-        "publisher": "APS"
+        "year": "2025",
+        "publisher": "IOP"
       },
       {
         "bibcode": "2024PhRvD.110d3002R",
@@ -540,6 +519,27 @@
         ],
         "title": [
           "Detectability of finite-temperature effects from neutron star mergers with next-generation gravitational wave detectors"
+        ],
+        "year": "2024",
+        "publisher": "APS"
+      },
+      {
+        "bibcode": "2024PhRvD.110d4037N",
+        "author": [
+          "Naseri, Mahdi",
+          "Bozzola, Gabriele",
+          "Paschalidis, Vasileios"
+        ],
+        "bibstem": [
+          "PhRvD",
+          "PhRvD.110"
+        ],
+        "doi": [
+          "10.1103/PhysRevD.110.044037",
+          "10.48550/arXiv.2406.15544"
+        ],
+        "title": [
+          "Exploring pathways to forming twin stars"
         ],
         "year": "2024",
         "publisher": "APS"
